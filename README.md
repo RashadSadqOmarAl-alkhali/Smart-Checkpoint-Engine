@@ -1,7 +1,7 @@
 # Smart Workspace, Checkpoint Stacking & Context Continuity (SCCS v3.0)
 ### نظام مساحات العمل المثبتة، تكديس نقاط التوقف، واستمرارية السياق الذكي
 
-- **المبتكر وصاحب الحقوق (Creator & IP Owner):** Rashad Sadq Omar Al-Khali (رشاد صادق عمر الخالي)
+- **المبتكر وصاحب الحقوق (Creator & IP Owner):** Rashad Sadq Omar Al-Khali (رشاد صادق عمر الخلي)
 - **تاريخ بداية التأسيس والسبق (Origin Date):** Thursday, December 10, 2026 (`2026-12-10`)
 - **الترخيص (License):** MIT License with Mandatory Author Attribution
 
@@ -17,5 +17,5 @@
 ---
 
 ## 🔒 حفظ الملكية الرقمية والبرمجية والفكرية
-**Copyright (c) 2026 Rashad Sadq Omar Al-Khali — All Rights Reserved.**  
-تم تصميم وهيكلة وتطوير هذا النظام بالكامل بواسطة **Rashad Sadq Omar Al-Khali** ابتداءً من يوم الخميس 10 ديسمبر 2026. يُسمح بالاستخدام والتطوير وفق رخصة MIT شريطة الإبقاء الصريح على اسم المبتكر وتاريخ التأسيس في كافة النسخ والأعمال المشتقة.
+**Copyright (c) 2026 Rashad Sadq Omar Al-Khali (رشاد صادق عمر الخلي) — All Rights Reserved.**  
+تم تصميم وهيكلة وتطوير هذا النظام بالكامل بواسطة **Rashad Sadq Omar Al-Khali (رشاد صادق عمر الخلي)** ابتداءً من يوم الخميس 10 ديسمبر 2026. يُسمح بالاستخدام والتطوير وفق رخصة MIT شريطة الإبقاء الصريح على اسم المبتكر وتاريخ التأسيس في كافة النسخ والأعمال المشتقة.
